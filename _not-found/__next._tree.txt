@@ -1,4 +1,4 @@
-:HL["/emils-kebab-preview/_next/static/chunks/2eqpy9kc4tfa-.css","style"]
+:HL["/emils-kebab-preview/_next/static/chunks/0z16lrrknb58j.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"lQZAxcGt1PMCukFxmb3AJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"9JFZVobrMyLGXcKiNM3E8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
